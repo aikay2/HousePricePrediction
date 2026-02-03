@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>House Price Predictor</title>
+</head>
+<body>
+    <h2>House Price Prediction</h2>
+
+    <form method="POST">
+        <label>Bedrooms:</label><br>
+        <input type="number" name="bedrooms" step="1" required><br><br>
+
+        <label>Bathrooms:</label><br>
+        <input type="number" name="bathrooms" step="1" required><br><br>
+
+        <label>Size (sqm):</label><br>
+        <input type="number" name="size" step="1" required><br><br>
+
+        <button type="submit">Predict Price</button>
+    </form>
+
+    {% if prediction %}
+        <h3>Estimated Price: {{ prediction | round(2) }}</h3>
+    {% endif %}
+</body>
+</html>
